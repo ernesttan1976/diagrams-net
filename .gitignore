@@ -1,0 +1,106 @@
+# Docker and Docker Compose
+.dockerignore
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# SSL certificates and keys (security sensitive)
+ssl/*.pem
+ssl/*.key
+ssl/*.crt
+ssl/*.p12
+ssl/*.pfx
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/*
+*.log
+*.log.*
+
+# Backup files
+backups/*
+!backups/.gitkeep
+
+# Diagrams and user data
+diagrams/*
+!diagrams/.gitkeep
+
+# Configuration overrides
+config/*
+!config/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node.js (if using any Node tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if using any Python tools)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Java (if using any Java tools)
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Git
+.git/
+.gitignore~
+
+# Docker volumes
+postgres_data/
+
+# Health check files
+.health_check
+
+# Local development overrides
+local.env
+docker-compose.local.yml
